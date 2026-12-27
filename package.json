@@ -1,0 +1,35 @@
+{
+  "name": "airbnb-vrbo-cohost-statements",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI and pure-JS engine for Airbnb and Vrbo co-host owner payout statements with cross-month night proration and commission rules.",
+  "main": "src/index.js",
+  "bin": {
+    "airbnb-vrbo-cohost-statements": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "airbnb",
+    "vrbo",
+    "cohost",
+    "short-term-rental",
+    "owner-statement",
+    "payout",
+    "accounting",
+    "csv",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Maicol Ortiz / Universo MAO AI",
+  "license": "MIT",
+  "homepage": "https://tools.universomaoai.com/tools/cohost-statements/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maicolortz/airbnb-vrbo-cohost-statements.git"
+  },
+  "dependencies": {}
+}
